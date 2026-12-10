@@ -8,8 +8,8 @@
 
 | 프로젝트 | 작업과 결과 |
 | --- | --- |
-| **GreenPick** | ESG 인증과 가격을 바탕으로 상품을 비교·추천하는 웹 서비스를 팀으로 개발하고 배포했습니다. [서비스 보기](https://greenpick0.netlify.app/) |
-| **KBO 승률 분석** | 2인 팀으로 10개 구단의 5시즌 기록을 분석했습니다. 제공 자료에서 승률과 OPS의 상관계수는 +0.526, 평균자책점은 −0.632였습니다. [분석 노트북과 그래프](https://github.com/juminu85-source/kbo-winrate-analysis) |
+| **GreenPick** | 팀 프로젝트에서 ESG 인증과 가격을 바탕으로 한 상품 평가 기준 설계와 비교·추천 웹 서비스 구현을 주로 맡았습니다. [서비스 보기](https://greenpick0.netlify.app/) |
+| **KBO 승률 분석** | 2인 팀 프로젝트에서 10개 구단의 5시즌 기록을 분석하는 작업 대부분을 맡았습니다. 제공 자료에서 승률과 OPS의 상관계수는 +0.526, 평균자책점은 −0.632였습니다. [분석 노트북과 그래프](https://github.com/juminu85-source/kbo-winrate-analysis) |
 | **반도체 센서 데이터 분석** | 부트캠프 실습을 바탕으로 센서 데이터 220,320행의 결측률을 점검하고, 변화량을 재표집해 2,000개 경로를 시뮬레이션했습니다. [분석 코드와 결과표](https://github.com/juminu85-source/semiconductor-sensor-practice) |
 | **UV 날씨 대시보드** | Docker Compose 구성, cron 설정, 외부 API 수집 스크립트, 지도 데이터 표시를 담당했습니다. [소스 코드와 실행 방법](https://github.com/juminu85-source/uv-weather-docker) |
 
